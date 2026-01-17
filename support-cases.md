@@ -63,3 +63,28 @@ The issue was caused by a sidebar link pointing to a file that doesn’t exist i
 If you’d like, we can also share tips on catching these issues earlier during development.
 
 
+---
+
+## Case 3: Custom MDX Component Does Not Render Correctly
+
+### User Report
+> A custom component appears broken or does not render correctly in one of our documentation pages.
+
+### Investigation
+- Reviewed the component definition in `components/Callout.mdx`
+- Noted that the component expects a required `type` prop
+- Checked how the component was imported and used in `api-reference.mdx`
+- Identified that the required prop was not provided during usage
+
+### Root Cause
+The component was used without passing a required prop, causing it to render incorrectly.
+
+### Resolution
+Updated the component usage to include the required `type` prop.
+
+### Customer Response
+Thanks for reaching out!
+
+The component itself is set up correctly, but it requires a `type` prop to render as expected. Once that prop is included in the component usage, the issue should be resolved.
+
+Let us know if you’d like help reviewing other custom components.
